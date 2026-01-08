@@ -1,0 +1,377 @@
+:root {
+  --color-black: #19191B;
+  --color-white: #FFFFFF;
+  --color-gray-dark: #696871;
+  --color-orange: #FF7143;
+  --color-violet: #5454D4;
+}
+
+html {
+  scroll-padding: 100px;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: dm sans, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.header {
+  position: fixed;
+  width: 100%;
+  background: white;
+  z-index: 999;
+  padding-block: 30px;
+  top: 0;
+}
+
+[class$="__container"] {
+  max-width: 1070px;
+  margin-inline: auto;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo:active {
+  transform: scale(0.98);
+}
+
+.header__list {
+  display: flex;
+  gap: 49px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.header__list-link {
+  color: var(--color-gray-dark);
+  font-family: dm sans, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.47px;
+  transition: color 0.3s ease;
+}
+
+.header__list-link.active {
+  color: var(--color-black);
+  border-bottom: 2px solid var(--color-violet);
+  padding-bottom: 10px;
+}
+
+.header__list-link:hover {
+  color: var(--color-black);
+}
+
+.header__button, .hero__button{
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: var(--color-white);
+  padding: 19px 59px;
+  border-radius: 10px;
+}
+
+.header__button {
+  background-color: var(--color-orange);
+}
+
+.header__button:hover, .hero__button:hover {
+  opacity: 90%;
+}
+
+main {
+  margin-top: 141px;
+}
+
+.hero {
+  padding-block: 70px;
+}
+
+.hero__container {
+  position: relative;
+}
+
+.hero__content {
+  max-width: 423px;
+  padding-block: 92px;
+}
+
+.hero__image {
+  position: absolute;
+  top: 0;
+  right: -75px;
+}
+
+.hero__title {
+  color: var(--color-black);
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 77px;
+  letter-spacing: -2.5px;
+}
+
+.hero__desc {
+  font-family: "Mulish", sans-serif;
+  font-size: 30px;
+  letter-spacing: -0.63px;
+  line-height: 30px;
+  color: var(--color-gray-dark);
+}
+
+.hero__buttons {
+  margin-top: 50px;
+  display: flex;
+  gap: 40px;
+}
+
+.hero__button {
+  background-color: var(--color-violet);
+}
+
+.hero__scroll {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E7E7E7;
+  border-radius: 100px;
+}
+
+.companies {
+  padding-block: 30px;
+}
+
+.companies__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.features {
+  padding-block: 120px;
+}
+
+.features__container {
+  display: flex;
+  flex-direction: column;
+  gap: 69px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.feature__content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 459px;
+}
+
+.feature__title {
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 30px;
+  letter-spacing: -1.56px;
+}
+
+.feature__desc {
+  font-family: "Mulish", sans-serif;
+  font-size: 20px;
+  letter-spacing: -0.63px;
+  line-height: 30px;
+}
+
+.feature__link:hover {
+  text-decoration: underline;
+}
+
+.mini-features {
+  padding-block: 32px;
+}
+
+.mini-feature__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 74px;
+}
+
+.mini-feature {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.mini-feature__header {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mini-feature__title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: -0.75px;
+}
+
+.mini-feature__desc {
+  font-family: "Mulish", sans-serif;
+  letter-spacing: -0.5px;
+  line-height: 24px;
+  color: var(--color-gray-dark);
+}
+
+.mini-feature__img {
+  height: 97px;
+}
+
+.subscription {
+  padding-block: 118px 158px;
+}
+
+.subscription__container {
+  display: flex;
+  flex-direction: column;
+  gap: 82px;
+}
+
+.subscription__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subscription__title {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: -1.88px;
+}
+
+.subscription__tabs {
+  display: flex;
+  border-block: 5px solid #F7F7FB;
+  border-inline: 6px solid #F7F7FB;
+  border-radius: 10px;
+}
+
+.subscription__tab {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  border: none;
+  background: #F7F7FB;
+  padding: 17px 57px;
+  border-radius: 0 10px 10px 0;
+  color: var(--color-black);
+  cursor: pointer;
+}
+
+.subscription__tab.active {
+  background: var(--color-violet);
+  border-radius: 10px 0 0 10px;
+  color: var(--color-white);
+}
+
+.subscription__plans {
+ display: grid;
+  grid-template-columns: 1fr 1.14fr 1fr;
+  gap: 17px;
+}
+
+.subscription__plan {
+  padding: 34px 23px 27px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.subscription__plan-title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -0.56px;
+  color: var(--color-gray-dark);
+}
+
+.subscription__plan-price {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 56px;
+  letter-spacing: -1.03px;
+  color: var(--color-black);
+  margin-top: 22px;
+}
+
+.subscription__plan-features {
+  font-family: "Mulish", sans-serif;
+  font-size: 17px;
+  line-height: 50px;
+  letter-spacing: -0.53px;
+  color: var(--color-gray-dark);
+  margin-top: 28px;
+}
+
+.subscription__plan-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: white;
+  padding-block: 19px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: var(--color-violet);
+  margin-top: 36px;
+}
+
+.subscription__plan-price > span {
+  font-size: 28px;
+}
+
+.subscription__plan.active {
+  background: var(--color-orange);
+}
+
+.subscription__plan.active .subscription__plan-title {
+  color: var(--color-white);
+}
+
+.subscription__plan.active .subscription__plan-price {
+  color: var(--color-white);
+}
+
+.subscription__plan.active .subscription__plan-features {
+  color: var(--color-white);
+}
+
+.subscription__plan.active .subscription__plan-button {
+  background: #9F3919;
+  color: var(--color-white);
+}
